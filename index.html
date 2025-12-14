@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TempratureConverter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Temperature Converter</h2>
+
+    <form onsubmit="convertTemp(); return false;">
+        <label>Enter Temperature</label>
+        <input type="text" id="temp" placeholder="Enter value" required>
+
+        <label>Select Unit You want To Convert</label>
+        <select id="baseunit" required>
+            <option value="">Select Unit</option>
+            <option value="c">Celsius (°C)</option>
+            <option value="f">Fahrenheit (°F)</option>
+            <option value="k">Kelvin (K)</option>
+        </select>
+         <label>Select Unit In Which You want To Convert</label>
+        <select id="requiredunit" required>
+            <option value="">Select Unit</option>
+            <option value="c">Celsius (°C)</option>
+            <option value="f">Fahrenheit (°F)</option>
+            <option value="k">Kelvin (K)</option>
+        </select>
+
+        <button type="submit">Convert</button>
+    </form>
+
+    <div class="result" id="result"></div>
+</div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
